@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".BasicCompare">
+    <View
+        android:id="@+id/rectangle_70"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:background="#EDE8E3"
+        />
+
+
+
+    <View
+        android:id="@+id/close_5"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="300dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="60dp"
+        android:background="@drawable/ic_close_black_24dp"
+        />
+
+
+
+    <View
+        android:id="@+id/compare_view"
+        android:layout_width="190dp"
+        android:layout_height="70dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="25dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/rectangle_13"
+        />
+
+    <!-- drawable/rectangle_3.xml -->
+
+
+    <TextView
+        android:id="@+id/compare"
+        android:layout_width="239dp"
+        android:layout_height="136dp"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="45dp"
+        android:text="@string/compare1"
+        android:textAppearance="@style/compare"
+        android:lineSpacingExtra="-8sp"
+        android:gravity="center_horizontal|top"
+        />
+    <!--
+    Font family: Inter
+    Line height: 21sp
+    -->
+
+    <!-- styles.xml -->
+
+
+    <!-- strings.xml -->
+
+
+    <TextView
+        android:id="@+id/lahti_vs_ta"
+        android:layout_width="244dp"
+        android:layout_height="60dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="37dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="133dp"
+        android:textAppearance="@style/lahti_vs_ta"
+        android:lineSpacingExtra="-19sp"
+        android:gravity="center_vertical"
+        />
+    <!--
+    Font family: Roboto
+    Line height: 18sp
+    (identical to box height)
+    -->
+
+    <!-- styles.xml -->
+
+    <RelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/some_id40"
+        android:layout_width="284.91dp"
+        android:layout_height="208.87dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="37dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="208dp"
+        />
+    <com.example.anew.finland.MyGraphView
+        android:id="@+id/bar_chart"
+        android:layout_width="400dp"
+        android:layout_height="208.87dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="37dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="208dp" />
+
+    <View
+        android:id="@+id/rectangle_30"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="#165DFF"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="100dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="430dp"
+        />
+    <TextView
+        android:id="@+id/city_1"
+        android:layout_width="50dp"
+        android:layout_height="20dp"
+        android:textAppearance="@style/title"
+        android:lineSpacingExtra="3sp"
+        android:gravity="center_vertical"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="130dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="430dp"
+
+        />
+    <View
+        android:id="@+id/rectangle_31"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="#14C9C9"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="270dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="430dp"
+        />
+
+    <TextView
+        android:id="@+id/city_2"
+        android:layout_width="50dp"
+        android:layout_height="20dp"
+        android:textAppearance="@style/title"
+        android:lineSpacingExtra="3sp"
+        android:gravity="center_vertical"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="300dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="430dp"
+
+        />
+    <!--
+    Font family: PingFang SC
+    Line height: 18sp
+    (identical to box height)
+    -->
+
+    <!-- styles.xml -->
+
+    <!-- strings.xml -->
+
+
+
+    <RelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/some_id41"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="45dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="450dp"
+        >
+        <lecho.lib.hellocharts.view.PieChartView
+            android:id="@+id/pie_chart1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/some_id43"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="232dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="455dp"
+        >
+        <lecho.lib.hellocharts.view.PieChartView
+            android:id="@+id/pie_chart2"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </RelativeLayout>
+</RelativeLayout>

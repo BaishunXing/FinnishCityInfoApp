@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".BasicInformation">
+    <View
+        android:id="@+id/rectangle_52"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:background="#EDE8E3"
+        />
+
+
+    <View
+        android:id="@+id/rectangle_1"
+        android:layout_width="190dp"
+        android:layout_height="50dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="16dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="33dp"
+        android:background="@drawable/rectangle_1"
+        />
+    <View
+        android:id="@+id/close_4"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="300dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/ic_close_black_24dp"
+        />
+    <!-- drawable/rectangle_1.xml -->
+
+    <TextView
+        android:id="@+id/basic_info"
+        android:layout_width="210dp"
+        android:layout_height="42dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="56dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="40dp"
+        android:text="@string/basic_info"
+        android:textAppearance="@style/basic_info"
+        android:lineSpacingExtra="-8sp"
+        android:gravity="center_vertical"
+        />
+    <!--
+    Font family: Roboto
+    Line height: 20sp
+    (identical to box height)
+    -->
+
+    <!-- strings.xml -->
+
+    <View
+        android:id="@+id/group_1"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="310dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="47dp"
+        />
+
+    <TextView
+        android:id="@+id/lahti"
+        android:layout_width="200dp"
+        android:layout_height="46dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="23dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="95dp"
+        android:textAppearance="@style/lahti"
+        android:lineSpacingExtra="-55sp"
+        android:gravity="center_vertical"
+        />
+    <!--
+    Font family: Roboto
+    Line height: 20sp
+    -->
+
+    <!-- styles.xml -->
+
+
+
+    <TextView
+        android:id="@+id/population_"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="28dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="160dp"
+        android:textAppearance="@style/population_"
+        android:lineSpacingExtra="-8sp"
+        android:gravity="center_vertical"
+        />
+    <!--
+    Font family: Roboto
+    Line height: 20sp
+    (identical to box height)
+    -->
+
+    <TextView
+        android:id="@+id/employment_"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="28dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="190dp"
+        android:textAppearance="@style/employment_"
+        android:lineSpacingExtra="-8sp"
+        android:gravity="center_vertical"
+        />
+    <TextView
+        android:id="@+id/sufficiency_"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="28dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="230dp"
+        android:textAppearance="@style/employment_"
+        android:lineSpacingExtra="-8sp"
+        android:gravity="center_vertical"
+        />
+    <TextView
+        android:id="@+id/company_num"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="28dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="270dp"
+        android:textAppearance="@style/employment_"
+        android:lineSpacingExtra="-8sp"
+        android:gravity="center_vertical"
+        />
+    <TextView
+        android:id="@+id/vaild_licence"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="28dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="320dp"
+        android:textAppearance="@style/population_1"
+        android:lineSpacingExtra="-8sp"
+        android:gravity="center_vertical"
+        />
+
+    <View
+        android:id="@+id/rectangle_54"
+        android:layout_width="355dp"
+        android:layout_height="150dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="34dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="410dp"
+        android:background="@drawable/city"
+        />
+
+</RelativeLayout>

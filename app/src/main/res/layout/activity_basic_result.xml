@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".BasicResult">
+    <View
+        android:id="@+id/rectangle_60"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:background="#EDE8E3"
+        />
+
+
+    <View
+        android:id="@+id/close_10"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="300dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/ic_close_black_24dp"
+        />
+
+
+
+
+    <View
+        android:id="@+id/group_15"
+        android:layout_width="190dp"
+        android:layout_height="214.58dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="103dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="120dp"
+        />
+    <ImageView
+        android:layout_width="190dp"
+        android:layout_height="190dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="103dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="120dp"
+        android:src="@drawable/finish"
+        />
+    <TextView
+        android:id="@+id/results_of_"
+        android:layout_width="300dp"
+        android:layout_height="28.58dp"
+        android:text="@string/results_of_"
+        android:textAppearance="@style/results_of_"
+        android:lineSpacingExtra="2sp"
+        android:translationY="-1.02sp"
+        android:gravity="top"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="90dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="310dp"
+        />
+    <!--
+    Font family: Abhaya Libre
+    Line height: 28sp
+    translationY compensates for the line height adjustment of text
+    -->
+
+    <!-- styles.xml -->
+
+    <!--12313-->
+
+    <!--123-->
+    <View
+        android:id="@+id/group_19"
+        android:layout_width="335dp"
+        android:layout_height="144dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="37dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="386dp"
+        />
+    <View
+        android:id="@+id/rectangle_70"
+        android:layout_width="335dp"
+        android:layout_height="144dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="37dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="386dp"
+        android:background="@drawable/rectangle_12"
+        />
+    <!--<View-->
+        <!--android:id="@+id/ellipse_1"-->
+        <!--android:layout_width="36dp"-->
+        <!--android:layout_height="36dp"-->
+        <!--android:layout_alignParentLeft="true"-->
+        <!--android:layout_marginLeft="53dp"-->
+        <!--android:layout_alignParentTop="true"-->
+        <!--android:layout_marginTop="404dp"-->
+        <!--android:background="#EDE8E3"-->
+        <!--/>-->
+    <ImageView
+        android:id="@+id/ellipse_1"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="53dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="404dp"
+        android:src="@drawable/total"
+        />
+
+    <TextView
+        android:id="@+id/score_gaine"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="105dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="412dp"
+        android:text="@string/score_gaine"
+        android:textAppearance="@style/score_gaine"
+        android:lineSpacingExtra="1sp"
+        android:translationY="-0.56sp"
+        android:gravity="top"
+        />
+    <TextView
+        android:id="@+id/total_num"
+        android:layout_width="35dp"
+        android:layout_height="50dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="331dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="412dp"
+        android:text="100"
+        android:textAppearance="@style/total_num"
+        android:lineSpacingExtra="1sp"
+        android:translationY="-0.56sp"
+        android:gravity="top"
+        />
+    <View
+        android:id="@+id/line_1"
+        android:layout_width="331dp"
+        android:layout_height="0dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="39dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="458dp"
+        android:background="@drawable/line_1"
+        />
+
+    <!--<View-->
+        <!--android:id="@+id/ellipse_2"-->
+        <!--android:layout_width="36dp"-->
+        <!--android:layout_height="36dp"-->
+        <!--android:layout_alignParentLeft="true"-->
+        <!--android:layout_marginLeft="53dp"-->
+        <!--android:layout_alignParentTop="true"-->
+        <!--android:layout_marginTop="476dp"-->
+        <!--android:background="#EDE8E3"-->
+        <!--/>-->
+    <ImageView
+        android:id="@+id/ellipse_2"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="53dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="476dp"
+       android:src="@drawable/correct"
+        />
+    <TextView
+        android:id="@+id/correct_pre"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="105dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="484dp"
+        android:text="@string/correct_pre"
+        android:textAppearance="@style/correct_pre"
+        android:lineSpacingExtra="1sp"
+        android:translationY="-0.56sp"
+        android:gravity="top"
+        />
+    <TextView
+        android:id="@+id/correct_id"
+        android:layout_width="10dp"
+        android:layout_height="50dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="345dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="484dp"
+        android:text="@string/correct_id"
+        android:textAppearance="@style/correct_id"
+        android:lineSpacingExtra="1sp"
+        android:translationY="-0.56sp"
+        android:gravity="top"
+        />
+    <View
+        android:id="@+id/rectangle_1"
+        android:layout_width="335dp"
+        android:layout_height="60dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="37dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="550dp"
+        android:background="@drawable/rectangle_11"
+        />
+    <TextView
+        android:id="@+id/okay"
+        android:layout_width="40dp"
+        android:layout_height="20dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="182dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="570dp"
+        android:text="@string/okay"
+        android:textAppearance="@style/okay"
+        android:lineSpacingExtra="1sp"
+        android:translationY="-0.56sp"
+        android:gravity="top"
+        />
+    <!--
+    Font family: Abhaya Libre
+    Line height: 20sp
+    (identical to box height)
+    translationY compensates for the line height adjustment of text
+    -->
+
+    <!-- styles.xml -->
+
+
+
+
+    <!--
+    Font family: Abhaya Libre
+    Line height: 20sp
+    (identical to box height)
+    translationY compensates for the line height adjustment of text
+    -->
+
+    <!-- styles.xml -->
+
+
+    <!--
+    Font family: Abhaya Libre
+    Line height: 20sp
+    (identical to box height)
+    translationY compensates for the line height adjustment of text
+    -->
+
+    <!-- styles.xml -->
+
+    <!-- strings.xml -->
+
+
+
+    <!-- drawable/line_1.xml -->
+
+
+    <!--
+    Font family: Abhaya Libre
+    Line height: 20sp
+    (identical to box height)
+    translationY compensates for the line height adjustment of text
+    -->
+
+    <!-- styles.xml -->
+
+    <!--
+    Font family: Abhaya Libre
+    Line height: 20sp
+    (identical to box height)
+    translationY compensates for the line height adjustment of text
+    -->
+
+
+
+
+
+
+</RelativeLayout>

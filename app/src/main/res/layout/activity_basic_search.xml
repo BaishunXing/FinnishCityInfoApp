@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".BasicSearch">
+
+    <View
+        android:id="@+id/rectangle_30"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:background="#EDE8E3"
+        />
+    <EditText
+        android:id="@+id/placeholder"
+        android:layout_width="232dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="22dp"
+        android:hint="search"
+        android:textAppearance="@style/placeholder"
+        android:lineSpacingExtra="2sp"
+        android:translationY="-0.86sp"
+        android:gravity="top"
+        android:drawableRight="@drawable/ic_mic_black_24dp"
+        />
+    <Button
+        android:id="@+id/button4"
+        android:layout_width="100dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="22dp"
+        android:layout_marginLeft="230dp"
+        android:text="search" />
+    <View
+        android:id="@+id/close_1"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="363dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="22dp"
+        android:background="@drawable/ic_close_black_24dp"
+        />
+
+
+
+    <View
+        android:id="@+id/rectangle_50"
+        android:layout_width="297dp"
+        android:layout_height="80dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="40dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="150dp"
+        android:background="@drawable/rectangle_4"
+        />
+    <TextView
+        android:id="@+id/latest"
+        android:layout_width="105dp"
+        android:layout_height="50dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="120dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="165dp"
+        android:text="@string/latest"
+        android:textAppearance="@style/latest"
+        android:lineSpacingExtra="-23sp"
+        android:gravity="center_horizontal|top"
+        />
+
+    <android.support.v7.widget.RecyclerView
+        android:id="@+id/recycleView"
+        android:layout_marginTop="280dp"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_marginLeft="100dp"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+
+        />
+
+    <!--<View-->
+        <!--android:id="@+id/city1"-->
+        <!--android:layout_width="287dp"-->
+        <!--android:layout_height="60dp"-->
+        <!--android:layout_alignParentLeft="true"-->
+        <!--android:layout_marginLeft="77dp"-->
+        <!--android:layout_alignParentTop="true"-->
+        <!--android:layout_marginTop="402dp"-->
+        <!--android:background="@drawable/rectangle_5"-->
+        <!--/>-->
+
+
+    <!--<TextView-->
+        <!--android:id="@+id/city1_name"-->
+        <!--android:layout_width="98dp"-->
+        <!--android:layout_height="40dp"-->
+        <!--android:layout_alignParentLeft="true"-->
+        <!--android:layout_marginLeft="168dp"-->
+        <!--android:layout_alignParentTop="true"-->
+        <!--android:layout_marginTop="427dp"-->
+        <!--android:text="@string/tampere"-->
+        <!--android:textAppearance="@style/tampere"-->
+        <!--android:lineSpacingExtra="-8sp"-->
+        <!--android:gravity="center_horizontal|top"-->
+        <!--/>-->
+
+    <!--<View-->
+        <!--android:id="@+id/city2"-->
+        <!--android:layout_width="287dp"-->
+        <!--android:layout_height="60dp"-->
+        <!--android:layout_alignParentLeft="true"-->
+        <!--android:layout_marginLeft="77dp"-->
+        <!--android:layout_alignParentTop="true"-->
+        <!--android:layout_marginTop="504dp"-->
+        <!--android:background="@drawable/rectangle_3"-->
+        <!--/>-->
+
+
+    <!--<TextView-->
+        <!--android:id="@+id/city2_name"-->
+        <!--android:layout_width="87dp"-->
+        <!--android:layout_height="40dp"-->
+        <!--android:layout_alignParentLeft="true"-->
+        <!--android:layout_marginLeft="173dp"-->
+        <!--android:layout_alignParentTop="true"-->
+        <!--android:layout_marginTop="529dp"-->
+        <!--android:text="@string/helsinki"-->
+        <!--android:textAppearance="@style/helsinki"-->
+        <!--android:lineSpacingExtra="-8sp"-->
+        <!--android:gravity="center_horizontal|top"-->
+        <!--/>-->
+
+
+
+    <!--<View-->
+        <!--android:id="@+id/city3"-->
+        <!--android:layout_width="287dp"-->
+        <!--android:layout_height="60dp"-->
+        <!--android:layout_alignParentLeft="true"-->
+        <!--android:layout_marginLeft="76dp"-->
+        <!--android:layout_alignParentTop="true"-->
+        <!--android:layout_marginTop="590dp"-->
+        <!--android:background="@drawable/rectangle_3"-->
+        <!--/>-->
+
+
+    <!--<TextView-->
+        <!--android:id="@+id/city3_name"-->
+        <!--android:layout_width="55dp"-->
+        <!--android:layout_height="40dp"-->
+        <!--android:layout_alignParentLeft="true"-->
+        <!--android:layout_marginLeft="187dp"-->
+        <!--android:layout_alignParentTop="true"-->
+        <!--android:layout_marginTop="615dp"-->
+        <!--android:text="@string/lahti"-->
+        <!--android:textAppearance="@style/lahti"-->
+        <!--android:lineSpacingExtra="-8sp"-->
+        <!--android:gravity="center_horizontal|top"-->
+        <!--/>-->
+
+</RelativeLayout>

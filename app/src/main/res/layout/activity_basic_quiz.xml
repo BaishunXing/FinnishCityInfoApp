@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".BasicQuiz">
+    <View
+        android:id="@+id/rectangle_3"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:background="#EDE8E3"
+        />
+
+
+    <View
+        android:id="@+id/group_14"
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="38dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="22dp"
+        />
+
+    <View
+        android:id="@+id/rectangle_5"
+        android:layout_width="100dp"
+        android:layout_height="30dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="38dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="29dp"
+        android:background="@drawable/rectangle_6"
+        />
+
+    <TextView
+        android:id="@+id/quiz_count"
+        android:layout_width="50dp"
+        android:layout_height="30dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="80dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="30dp"
+        android:text="200"
+        android:textAppearance="@style/population_"
+        android:lineSpacingExtra="-3sp"
+        android:gravity="top"
+        />
+    <!--
+    Font family: Abhaya Libre
+    Line height: 14sp
+    (identical to box height)
+    -->
+
+    <!-- styles.xml -->
+
+    <View
+        android:id="@+id/image_10"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="46dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="36dp"
+        android:background="@drawable/icon"
+        />
+
+    <!-- drawable/image_3.xml -->
+
+    <RelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/quiz1"
+        android:layout_width="36dp"
+        android:layout_height="23dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="178dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="29dp"
+        />
+    <TextView
+        android:id="@+id/some_id11"
+        android:layout_width="100dp"
+        android:layout_height="30dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="200dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="29dp"
+        android:text="QUIZ"
+        android:textAppearance="@style/population_"
+        android:lineSpacingExtra="-3sp"
+        android:gravity="top"
+        />
+
+    <View
+        android:id="@+id/group_10"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="300dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="29dp"
+        android:background="@drawable/ic_close_black_24dp"
+        />
+    <View
+        android:id="@+id/rectangle_2"
+        android:layout_width="300dp"
+        android:layout_height="12dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="30dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="87dp"
+        android:background="@drawable/rectangle_8"
+        />
+
+    <!-- drawable/rectangle_2.xml -->
+
+    <View
+        android:id="@+id/group_6"
+        android:layout_width="300dp"
+        android:layout_height="12dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="30dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="87dp"
+        />
+
+    <View
+        android:id="@+id/quesstion_len"
+        android:layout_width="30dp"
+        android:layout_height="12dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="30dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="87dp"
+        android:background="@drawable/rectangle_7"
+        />
+
+    <!-- drawable/rectangle_3.xml -->
+
+
+    <TextView
+        android:id="@+id/quiz_id"
+        android:layout_width="60dp"
+        android:layout_height="30dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="342dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="80dp"
+        android:text="@string/quiz_id"
+        android:textAppearance="@style/quiz_id"
+        android:lineSpacingExtra="4sp"
+        android:gravity="center_vertical"
+        />
+
+    <TextView
+        android:id="@+id/question_name"
+        android:layout_width="match_parent"
+        android:layout_height="149dp"
+        android:layout_marginTop="100dp"
+        android:layout_marginLeft="32dp"
+        android:text="@string/there_is_1_"
+        android:textAppearance="@style/there_is_1_"
+        android:lineSpacingExtra="4sp"
+        android:gravity="center_vertical"
+        />
+
+
+    <View
+        android:id="@+id/group_15"
+        android:layout_width="335dp"
+        android:layout_height="60dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="38dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="260dp"
+        android:background="@drawable/rectangle_10"
+        />
+
+    <View
+        android:id="@+id/result1"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="54dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="275dp"
+        android:background="#EDE8E3"
+        />
+
+
+
+    <TextView
+        android:id="@+id/a"
+        android:layout_width="20dp"
+        android:layout_height="30dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="66dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="275dp"
+        android:text="@string/a"
+        android:textAppearance="@style/a"
+        android:gravity="top"
+        />
+    <TextView
+        android:id="@+id/answer1"
+        android:layout_width="100dp"
+        android:layout_height="30dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="188dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="275dp"
+        android:text="@string/false1"
+        android:textAppearance="@style/false1"
+        android:lineSpacingExtra="1sp"
+        android:translationY="-0.62sp"
+        android:gravity="top"
+        />
+    <!--
+    Font family: Roboto
+    Line height: 20sp
+    (identical to box height)
+    translationY compensates for the line height adjustment of text
+    -->
+    <View
+        android:id="@+id/group_4"
+        android:layout_width="335dp"
+        android:layout_height="60dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="38dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="360dp"
+        android:background="@drawable/rectangle_10"
+        />
+    <View
+        android:id="@+id/result2"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="54dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="370dp"
+        android:background="#EDE8E3"
+        />
+
+
+
+    <TextView
+        android:id="@+id/b"
+        android:layout_width="20dp"
+        android:layout_height="30dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="66dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="370dp"
+        android:text="B"
+        android:textAppearance="@style/a"
+        android:gravity="top"
+        />
+    <TextView
+        android:id="@+id/answer2"
+        android:layout_width="100dp"
+        android:layout_height="30dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="188dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="370dp"
+        android:text="true"
+        android:textAppearance="@style/false1"
+        android:lineSpacingExtra="1sp"
+        android:translationY="-0.62sp"
+        android:gravity="top"
+        />
+    <View
+        android:id="@+id/group_7"
+        android:layout_width="335dp"
+        android:layout_height="60dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="32dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="500dp"
+        />
+    <View
+        android:id="@+id/next"
+        android:layout_width="335dp"
+        android:layout_height="60dp"
+        android:layout_marginLeft="32dp"
+        android:background="@drawable/rectangle_9"
+        android:alpha="0.5"
+        android:layout_marginTop="500dp"
+        />
+
+    <!-- drawable/rectangle_1.xml -->
+    <TextView
+        android:id="@+id/continue1"
+        android:layout_width="100dp"
+        android:layout_height="30dp"
+        android:text="@string/continue1"
+        android:textAppearance="@style/continue1"
+        android:lineSpacingExtra="1sp"
+        android:translationY="-0.56sp"
+        android:layout_marginLeft="175dp"
+        android:layout_marginTop="520dp"
+        />
+
+</RelativeLayout>

@@ -1,0 +1,52 @@
+{
+  "query": [
+    {
+      "code": "Alue",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "MA1"
+        ]
+      }
+    },
+    {
+      "code": "Sukupuoli",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "S"
+        ]
+      }
+    },
+    {
+      "code": "Ikäluokka",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "SSS"
+        ]
+      }
+    },
+    {
+      "code": "Ajokorttiluokka",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "000"
+        ]
+      }
+    },
+    {
+      "code": "Ajankohta",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "1.1.2022"
+        ]
+      }
+    }
+  ],
+  "response": {
+    "format": "json-stat2"
+  }
+}

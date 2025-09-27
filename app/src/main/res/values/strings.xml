@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">Finland</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_activity_main_navigation">mainNavigation</string>
+    <string name="basic_infor">basic information about city</string>
+    <string name="compare">compare</string>
+    <string name="weather">weather</string>
+    <string name="quiz">quiz</string>
+    <string name="welcome_wha">
+welcome!\nwhat can I help you today?
+</string>
+    <string name="title_activity_basic_information">BasicInformation</string>
+    <string name="latest">Latest</string>
+    <string name="tampere">
+        Tampere
+    </string>
+    <string name="lahti">
+        lahti
+    </string>
+    <string name="helsinki">
+    Helsinki
+</string>
+    <string name="placeholder">
+        Search
+    </string>
+    <string name="some_id">
+        27
+    </string>
+    <string name="basic_info">
+        Basic Info
+    </string>
+    <string name="population_">
+    Population: 100k
+</string>
+    <string name="employment_">
+        Employment Rate: 90%
+    </string>
+    <string name="population_1">
+        Population age distribution:\n\n0-4 years:  6-8% \n5-14 years: roughly 12-18%\n15-24 years: around 12-20%\n25-54 years: approximately 40-45% \n55-64 years: about 10-15% \nover 65 years : approximately 8-12%
+    </string>
+    <string name="title_activity_basic_quiz">BasicQuiz</string>
+
+    <string name="there_is_1_">
+        There is 1 million people living in lahti
+    </string>
+    <string name="quiz_id">
+        1/10
+    </string>
+    <string name="a">
+        A
+    </string>
+    <string name="false1">
+        false
+    </string>
+    <string name="continue1">
+        CONTINUE
+    </string>
+    <string name="okay">
+        OKAY
+    </string>
+    <string name="score_gaine">
+        SCORE GAINED
+    </string>
+    <string name="correct_pre">
+        CORRECT PREDICTIONS
+    </string>
+    <string name="correct_id">
+        4
+    </string>
+    <string name="results_of_">
+        Results of  Quiz #156
+    </string>
+    <string name="compare1">
+        Compare
+    </string>
+    <string name="lahti_vs_ta">
+        Lahti vs Tampere
+    </string>
+    <string name="tuesday_23_">
+        Tuesday, 23 April
+    </string>
+    <string name="weather_id">
+    27
+</string>
+    <string name="title_activity_basic_weather">BasicWeather</string>
+</resources>

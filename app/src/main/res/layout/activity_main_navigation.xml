@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".mainNavigation">
+    <View
+        android:id="@+id/rectangle_3"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:background="#EDE8E3"
+        />
+
+    <TextView
+        android:id="@+id/welcome_wha"
+        android:layout_width="match_parent"
+        android:layout_height="132dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="16dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="10dp"
+        android:text="@string/welcome_wha"
+        android:textAppearance="@style/welcome_wha"
+        android:lineSpacingExtra="12sp"
+        android:gravity="center_horizontal|center_vertical"
+        />
+    <!--
+    Font family: Roboto
+    Line height: 50sp
+    -->
+
+    <!-- styles.xml -->
+
+    <RelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/some_id"
+        android:layout_width="81dp"
+        android:layout_height="90dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="174dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="120dp"
+        />
+    <ImageView
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/some_id30"
+        android:layout_width="81dp"
+        android:layout_height="90dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="174dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="120dp"
+        android:src="@mipmap/ic_launcher"
+        />
+
+    <RelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/card"
+        android:layout_width="331dp"
+        android:layout_height="151dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="49dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="210dp"
+        android:background="@drawable/card"
+        />
+    
+    <!-- drawable/card.xml -->
+
+    <TextView
+        android:id="@+id/basic_infor"
+        android:layout_width="297dp"
+        android:layout_height="102dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="66dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="224dp"
+        android:text="@string/basic_infor"
+        android:textAppearance="@style/basic_infor"
+        android:lineSpacingExtra="12sp"
+        android:gravity="center_horizontal|center_vertical"
+        />
+    <!--
+    Font family: Roboto
+    Line height: 50sp
+    -->
+
+    <!-- styles.xml -->
+
+    <RelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/card1"
+        android:layout_width="160dp"
+        android:layout_height="132dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="49dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="380dp"
+        android:background="@drawable/card1"
+        />
+
+    <!-- drawable/card.xml -->
+
+    <TextView
+        android:id="@+id/weather"
+        android:layout_width="150dp"
+        android:layout_height="48dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="67dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="410dp"
+        android:text="@string/weather"
+        android:textAppearance="@style/weather"
+        android:lineSpacingExtra="-3sp"
+        android:gravity="center_vertical"
+        />
+    <!--
+    Font family: Barlow
+    Line height: 35sp
+    -->
+
+    <!-- styles.xml -->
+
+    <RelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/card2"
+        android:layout_width="157dp"
+        android:layout_height="132dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="223dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="380dp"
+        android:background="@drawable/card2"
+        />
+
+    <!-- drawable/card.xml -->
+
+    <TextView
+        android:id="@+id/quiz"
+        android:layout_width="100dp"
+        android:layout_height="48dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="272dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="410dp"
+        android:text="@string/quiz"
+        android:textAppearance="@style/quiz"
+        android:lineSpacingExtra="-3sp"
+        android:gravity="center_vertical"
+        />
+    <!--
+    Font family: Barlow
+    Line height: 35sp
+    -->
+
+    <!-- styles.xml -->
+
+
+    <!-- strings.xml -->
+
+
+    <RelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/card3"
+        android:layout_width="331dp"
+        android:layout_height="120dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="49dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="530dp"
+        android:background="@drawable/card3"
+        />
+
+    <!-- drawable/card.xml -->
+
+    <TextView
+        android:id="@+id/compare"
+        android:layout_width="136dp"
+        android:layout_height="61dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="147dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="554dp"
+        android:text="@string/compare"
+        android:textAppearance="@style/compare"
+        android:lineSpacingExtra="-3sp"
+        android:gravity="center_vertical"
+        />
+
+</RelativeLayout>
+
